@@ -5,8 +5,8 @@
 
 <h3> 👨🏻‍💻 About Me </h3>
 
-- 🔭 &nbsp; Staff Application Security Engineer | PNPT
-- 🔐 &nbsp; Building offensive security programs and secure infrastructure at scale.
+- 🔭 &nbsp; Principal Security Engineer | PNPT
+- 🔐 &nbsp; Building security programs and secure infrastructure at scale.
 - 🏗️ &nbsp; 477TB Kubernetes homelab — GitOps, Cilium, full CNCF stack.
 - 🤖 &nbsp; AI + Security — MCP tooling, multi-agent orchestration on K8s.
 - 🌱 &nbsp; Cybersecurity professional and artificial intelligence enthusiast.
